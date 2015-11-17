@@ -12,7 +12,7 @@ Classe Sac
 Méthodes pour construire les défenses.
 Case fouillée → tous les items apparents pour tous les joueurs
 
-Défenses : 1 classe pour la construction de tous les types de défenses, ou 1 classe par type ?
+## **Défenses :** _1 classe pour la construction de tous les types de défenses, ou 1 classe par type ?_
 Joueur commence le chantier → ressources nécessaires aussitôt consommées
 
 Mur d'enceinte : 20 planches, 5 plaques de métal ; 10 PA ; 20 zombies
@@ -24,10 +24,10 @@ Miradors avec mitrailleuses automatiques : 75 planches, 75 plaques de métal ; 5
 Abris anti-atomique : 100 planches, 200 plaques de métal ; 60 PA ; 500 zombies
 
 
-Méthodes actions des joueurs :
+## **Méthodes actions des joueurs :**
 En ville : prendre une gourde, prendre une ration, déposer le contenu du sac (entrepôt), construire une défense, fermer / ouvrir la porte, sortir
 Dans l'outre-monde : se déplacer (si pas de zombies sur la case courante), fouiller, ramasser, déposer, consommer (eau / ration / boisson énergisante), tuer un zombie (10% de chance de perdre 10 PV), 
 
 
-Actions coûtant des PA :
+## **Actions coûtant des PA :**
 Tuer un zombie, construire une défense, 
