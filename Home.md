@@ -15,13 +15,13 @@ Case fouillée → tous les items apparents pour tous les joueurs
 ## **Défenses :** _1 classe pour la construction de tous les types de défenses, ou 1 classe par type ?_
 Joueur commence le chantier → ressources nécessaires aussitôt consommées
 
-Mur d'enceinte : 20 planches, 5 plaques de métal ; 10 PA ; 20 zombies
-Fils barbelés : 20 planches, 30 plaques de métal ; 20 PA ; 30 zombies
-Fosses à zombies : 50 planches, 25 plaques de métal ; 30 PA ; 50 zombies
-Mines autour de la ville : 10 planches, 50 plaques de métal ; 30 PA ; 50 zombies
-Portes blindées : 50 planches, 50 plaques de métal ; 40 PA ; 100 zombies
-Miradors avec mitrailleuses automatiques : 75 planches, 75 plaques de métal ; 50 PA ; 200 zombies 
-Abris anti-atomique : 100 planches, 200 plaques de métal ; 60 PA ; 500 zombies
+* Mur d'enceinte : 20 planches, 5 plaques de métal ; 10 PA ; 20 zombies
+* Fils barbelés : 20 planches, 30 plaques de métal ; 20 PA ; 30 zombies
+* Fosses à zombies : 50 planches, 25 plaques de métal ; 30 PA ; 50 zombies
+* Mines autour de la ville : 10 planches, 50 plaques de métal ; 30 PA ; 50 zombies
+* Portes blindées : 50 planches, 50 plaques de métal ; 40 PA ; 100 zombies
+* Miradors avec mitrailleuses automatiques : 75 planches, 75 plaques de métal ; 50 PA ; 200 zombies 
+* Abris anti-atomique : 100 planches, 200 plaques de métal ; 60 PA ; 500 zombies
 
 
 ## **Méthodes actions des joueurs :**
